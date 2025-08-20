@@ -1,0 +1,67 @@
+.mainContainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    .innerContainer{
+        width: 30%;
+    }
+}
+.list{
+     height: 70vh;
+    overflow-y: scroll;
+    .noFound{
+        display: flex;
+        justify-content: flex-start;
+        margin-left: 20px;
+        margin-top: 10px;
+        span{
+            font-weight: 600;
+        }
+    }
+}
+.contactList{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    margin-top: 10px;
+    .details{
+        display: flex;
+        flex-direction: column;
+        margin-left: 20px;
+        align-items: start;
+        color: #213547;
+        .name{
+            font-weight: 700;
+        }
+    }
+    .image{
+        margin-left: 20px;
+        border-radius: 50%;
+        background-color: #eee;
+        width: 50px;
+        height: 50px;
+    }
+}
+.input{
+    width: 90%;
+    padding: 8px;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    border-color: #e0e0e0;
+}
+@media screen and (max-width: 780px) {
+    .mainContainer{
+    .innerContainer{
+            width: 80%;
+        }
+    }  
+}
+@media screen and (max-width: 480px) {
+    .mainContainer{
+    .innerContainer{
+            width: 80%;
+        }
+    }  
+}
